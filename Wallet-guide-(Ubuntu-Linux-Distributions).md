@@ -25,7 +25,7 @@ This should create a private address and stores its key in your local wallet fil
 **To get a list of all addresses in your wallet for which you have a spending key, run this command:**
 > $ ./src/koto-cli z_listaddresses
 
-You should see something like：
+You should see something like：                                                                              
 `[                                                                                                      
     "zcA6qngiR3U7HxYopyTWkaDLwYBd83D5MT7Jb9gpgTzPLMZytzRbtdPP1Syv4RvRgHeoZrJWSask3DyfwXG9DGPMWMvX7aC",
     "zcBqWB8VDjVER7uLKb4oHp2v54v2a1jKd9o4FY7mdgQ3gDfG8MiZLvdQga8JK3t58yjXGjQHzMzkGUxSguSs6ZzqpgTNiZG"
