@@ -35,7 +35,7 @@ If everything is built as said, you should be able to start the wallet!
 To run it in the background (without the node metrics screen that is normally displayed) use 
 > ./koto/src/kotod --daemon
 
-**NOTE:**The Koto blockchain will start downloading when you first run it! Be patient and wait till it finishes downloading then create addresses!
+**NOTE:** The Koto blockchain will start downloading when you first run it! Be patient and wait till it finishes downloading then create addresses!
 
 
 ### GUI Usage
