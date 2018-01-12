@@ -28,6 +28,16 @@ Please replace `username` and `password` with your own credentials.
 **NOTE:** Because of DNSSeed, addnode is not always necessary, but if you are not connected to any connections after 5 minutes, please try adding this node to koto.conf with the following command.
 > echo "addnode = 160.16.79.210" >> ~ /. koto / koto.conf
 
+### Running the wallet
+If everything is built as said, you should be able to start the wallet!
+> $ ./koto/src/kotod
+
+To run it in the background (without the node metrics screen that is normally displayed) use 
+> ./koto/src/kotod --daemon
+
+**NOTE:**The Koto blockchain will start downloading when you first run it! Be patient and wait till it finishes downloading then create addresses!
+
+
 ### GUI Usage
 If you like using GUI instead of the command line, you can build a GUI wallet! (`KotoSwingWalletUI.jar`) You can find build instructions in the description of https://github.com/koto-dev/zcash-swing-wallet-ui .
 > sudo apt - get install git default - jdk ant (Ubuntu runs here)                          
