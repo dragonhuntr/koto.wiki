@@ -40,9 +40,9 @@ If you would like to send Koto to an address, you can do so by doing:
 **PRIVATE ADDRESS**                                                                       
 `$ ./src/koto-cli z_sendmany "PRIVATE_ADDRESS" "[{\"amount\": AMOUNT_OF_KOTO, \"address\": \"RECEIVER_ADDRESS"}]"`
 
-After waiting for about a minute or so, you can check and see if the operation has finished and produced a result:
-`$ ./src/koto-cli z_getoperationresult`
-`$ ./src/koto-cli t_getoperationresult`
+After waiting for about a minute or so, you can check and see if the operation has finished and produced a result:                  
+`$ ./src/koto-cli z_getoperationresult`                                                                                         
+`$ ./src/koto-cli t_getoperationresult`                                                                                
 Example output:
 > [
     {
