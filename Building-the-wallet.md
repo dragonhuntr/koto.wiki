@@ -13,9 +13,9 @@ python python-zmq zlib1g-dev wget bsdmainutils automake curl
 > git clone https://github.com/koto-dev/ koto.git                            
 > cd koto                                                
 > ./zcutil/fetch-params.sh                                                      
-> ./zcutil/build.sh --disable-rust `-j $ (nproc)`
+> ./zcutil/build.sh --disable-rust -j $ (nproc)
 
-Please add -j $ (nproc) if you can not build due to insufficient memory.
+Please remove `-j $ (nproc)` if you can not build due to insufficient memory.
 
 ### Creating koto.conf before running
 > mkdir -p ~ /. koto 
