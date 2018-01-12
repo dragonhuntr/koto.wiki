@@ -58,9 +58,9 @@ You should be able to execute `KotoSwingWalletUI.jar` if built correctly.
 > · Src / koto-cli setgenerate true                                              
 · gen = 1 in koto.conf
 
-By default settings, Koto will be added to a new address each time they are mined. You can specify the recipient's address with `-mineraddress`
+By default settings, Koto will be added to a new address each time they are mined. You can specify the recipient's address with `-mineraddress`                                                
 An example of specifying the number of threads and performing mining with kotod alone is as follows:
-> src/kotod -genproclimit=スレッド数 -gen -mineraddress=(your address goes here) -minetolocalwallet
+> src/kotod -genproclimit=(number of threads) -gen -mineraddress=(your address goes here) -minetolocalwallet
 
 If you want a separate CPUMiner, you can use this: https://github.com/koto-dev/cpuminer-yescrypt
 Build and use it to mine.
