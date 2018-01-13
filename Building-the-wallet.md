@@ -8,9 +8,8 @@ If wallet.dat is broken/corrupted, you may do `kotod -salvagewallet` to (hopeful
 #  Build Instructions (Ubuntu/Linux)
 You can build according to the instructions found here: https://github.com/zcash/zcash/wiki/1.0-User-Guide
 The summary of the page is as follows.
-> sudo apt-get install build-essential pkg-config libc6-dev m4 g ++ - multilib autoconf libtool ncurses-dev unzip git 
-python python-zmq zlib1g-dev wget bsdmainutils automake curl                                  
-> git clone https://github.com/koto-dev/ koto.git                            
+> sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python python-zmq zlib1g-dev wget bsdmainutils automake curl                     
+> git clone https://github.com/koto-dev/koto.git                            
 > cd koto                                                
 > ./zcutil/fetch-params.sh                                                      
 > ./zcutil/build.sh --disable-rust -j $ (nproc)
