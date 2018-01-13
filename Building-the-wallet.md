@@ -17,9 +17,9 @@ The summary of the page is as follows.
 Please remove `-j $ (nproc)` if you can not build due to insufficient memory.
 
 ### Creating koto.conf before running
-> mkdir -p ~ /. koto 
-> echo "rpcuser = username" >> ~ / .koto / koto.conf 
-> echo "rpcpassword = password" >> ~ / .koto / koto.conf
+> mkdir -p ~ /. koto                                                                      
+> echo "rpcuser = username" >> ~ / .koto / koto.conf                                                                    
+> echo "rpcpassword = password" >> ~ / .koto / koto.conf                                                                   
 
 Please replace `username` and `password` with your own credentials.                                  
 
